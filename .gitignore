@@ -1,0 +1,46 @@
+# Secretos y credenciales — nunca van al repositorio
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials*.json
+*secret*
+*token*
+*.kdbx
+
+# Dependencias
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Artefactos de construcción
+dist/
+build/
+out/
+target/
+coverage/
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Respaldos locales
+*.bak
+*.orig
+*.rej
