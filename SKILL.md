@@ -3,6 +3,8 @@ name: timonel
 description: Director de desarrollo de Software con una oficina de 18 agentes especialistas que cubre el ciclo completo del software, del requerimiento a la operación, con gobernanza por riesgo y evidencia en cada entrega.
 ---
 
+> Versión instalable de esta misma skill: `skills/timonel/SKILL.md` (formato estándar Agent Skills, con `install.sh` / `install.ps1` en la raíz del repo). Este archivo se conserva como versión documental.
+
 # Timonel — Director de desarrollo de Software
 
 ## Qué es

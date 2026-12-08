@@ -42,15 +42,56 @@ Todos los agentes reportan solo al Director, nunca entre ellos sin pasar por él
 
 ## Cómo instalarlo
 
-Requisitos: una IA que soporte agentes (subagentes), skills en formato `SKILL.md` y fichas de agente en formato `AGENT.yaml`.
+Requisitos: una IA que soporte agentes (subagentes) y skills en formato `SKILL.md`. La skill instalable es `skills/timonel/SKILL.md` (formato estándar Agent Skills); `SKILL.md` en la raíz es la misma skill en su versión documental. El instalador no pide claves ni credenciales.
 
-1. Clona este repositorio.
-2. Carga `SKILL.md` como la skill `timonel` en tu sistema de agentes.
-3. Carga las fichas de `agents/` como los agentes de la oficina. `agents/timonel.yaml` es la identidad de Timonel; `agents/01-director.yaml` es su rol de Director dentro de la oficina.
-4. Define tu proyecto: alcance, criterios de aceptación comprobables y stack tecnológico.
-5. Asigna skills a cada agente **por proyecto** (las fichas vienen con la lista vacía a propósito) y clasifica cada skill por riesgo (ALTO / MEDIO / BAJO) antes de usarla.
-6. Trabaja por las 11 etapas del flujo (`docs/workflow.md`). Nada pasa a producción sin revisión, pruebas y autorización.
-7. El propietario aprueba publicar, enviar, comprar o borrar, una por una. Nada de eso se hace sin su sí.
+### Un comando (recomendado)
+
+El instalador detecta la IA instalada en el equipo y copia la skill a su carpeta de skills, con las fichas de los 18 agentes incluidas.
+
+**macOS / Linux:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.sh | bash
+```
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.ps1 | iex
+```
+
+Para una IA concreta o para todas a la vez:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.sh | bash -s -- --codex
+curl -fsSL https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.sh | bash -s -- --all
+```
+
+| IA | Destino de la instalación |
+|---|---|
+| Claude Code | `~/.claude/skills/timonel` |
+| Codex | `~/.codex/skills/timonel` |
+| Gemini CLI | `~/.gemini/skills/timonel` |
+| Muse / Copilot | `~/.copilot/skills/timonel` |
+| Cualquier otra | `~/.skills/timonel` (`--generic`) o `--dir RUTA` |
+
+### Como plugin de Claude Code
+
+```text
+/plugin marketplace add ArgenisPadill/Timonel
+/plugin install timonel
+```
+
+### Manual (cualquier IA con skills)
+
+1. Clona este repositorio: `git clone https://github.com/ArgenisPadill/Timonel.git`
+2. Desde la copia clonada, ejecuta `bash install.sh` (instala en la IA detectada; con `--codex`, `--gemini`, `--copilot`, `--generic` o `--all` eliges otra). O copia a mano la carpeta `skills/timonel/` a la carpeta de skills de tu IA (ver la tabla de arriba).
+3. Las fichas de `agents/` ya van copiadas dentro de la skill instalada (`skills/timonel/agents/`). `agents/timonel.yaml` es la identidad de Timonel; `agents/01-director.yaml` es su rol de Director dentro de la oficina.
+4. Pídele a tu IA: «usa la skill timonel para dirigir este proyecto».
+5. Define tu proyecto: alcance, criterios de aceptación comprobables y stack tecnológico.
+6. Asigna skills a cada agente **por proyecto** (las fichas vienen con la lista vacía a propósito) y clasifica cada skill por riesgo (ALTO / MEDIO / BAJO) antes de usarla.
+7. Trabaja por las 11 etapas del flujo (`docs/workflow.md`). Nada pasa a producción sin revisión, pruebas y autorización.
+8. El propietario aprueba publicar, enviar, comprar o borrar, una por una. Nada de eso se hace sin su sí.
 
 ## Inicio rápido
 
@@ -68,7 +109,13 @@ Requisitos: una IA que soporte agentes (subagentes), skills en formato `SKILL.md
 ```text
 timonel/
 ├── README.md            # Este archivo
-├── SKILL.md             # Definición de la skill Timonel
+├── SKILL.md             # Definición de la skill Timonel (versión documental)
+├── install.sh           # Instalador para macOS / Linux (Claude Code, Codex, Gemini, Copilot)
+├── install.ps1          # Instalador para Windows (PowerShell)
+├── .claude-plugin/      # Plugin de Claude Code (plugin.json, marketplace.json)
+├── skills/timonel/      # Skill instalable (formato estándar Agent Skills)
+│   ├── SKILL.md         # Definición de la skill Timonel (versión instalable)
+│   └── references/      # Gobernanza, flujo, agentes y conocimiento compartido
 ├── .gitignore           # Estándar para un proyecto de agente
 ├── agents/
 │   ├── timonel.yaml     # Identidad de Timonel (rol de Director)
