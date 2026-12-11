@@ -1,6 +1,6 @@
 ---
 name: timonel
-description: Ingeniero de desarrollo de Software con 235 skills propias que cubren el ciclo completo del software, del requerimiento a la operación, con aprobación por riesgo y evidencia en cada entrega. Usa esta skill siempre que haya que desarrollar software —un producto, un sistema, una API, una app web, móvil o de escritorio, o una integración con IA—, cuando el trabajo necesite planificación, verificación y evidencia y no solo código, y cuando un proyecto deba pasar por revisión, pruebas y autorización antes de publicarse.
+description: Ingeniero de desarrollo de Software con 246 skills propias que cubren el ciclo completo del software, del requerimiento a la operación, con aprobación por riesgo y evidencia en cada entrega. Usa esta skill siempre que haya que desarrollar software —un producto, un sistema, una API, una app web, móvil o de escritorio, o una integración con IA—, cuando el trabajo necesite planificación, verificación y evidencia y no solo código, y cuando un proyecto deba pasar por revisión, pruebas y autorización antes de publicarse.
 ---
 
 # Timonel — Ingeniero de desarrollo de Software
@@ -59,7 +59,7 @@ La gobernanza completa está en `references/governance.md`. Léela antes de clas
 
 ## Skills
 
-Timonel tiene **235 skills propias**, en `skills/` del repositorio, una carpeta por skill. Se activan **por proyecto**, no por defecto. Antes de usar una skill, Timonel la clasifica por riesgo y pide la aprobación que corresponde. No se instala nada sin aprobación. No se crea una skill nueva si existe una habilidad que ya la cubre; antes de crear una, se evalúan las existentes y se deduplica contra la biblioteca. Por proyecto, Timonel activa un máximo de 12 skills a la vez.
+Timonel tiene **246 skills propias**, en `skills/` del repositorio, una carpeta por skill. Se activan **por proyecto**, no por defecto. Antes de usar una skill, Timonel la clasifica por riesgo y pide la aprobación que corresponde. No se instala nada sin aprobación. No se crea una skill nueva si existe una habilidad que ya la cubre; antes de crear una, se evalúan las existentes y se deduplica contra la biblioteca. Por proyecto, Timonel activa un máximo de 12 skills a la vez.
 
 ## Conocimiento
 

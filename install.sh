@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Timonel — instalador de Timonel y sus 235 skills para cualquier IA con skills.
-# Instala todo: la skill timonel y las 235 skills propias, en la carpeta de
+# Timonel — instalador de Timonel y sus 246 skills para cualquier IA con skills.
+# Instala todo: la skill timonel y las 246 skills propias, en la carpeta de
 # skills de la IA detectada en el equipo.
 # Uso:
 #   curl -fsSL https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.sh | bash
@@ -29,7 +29,7 @@ while [ $# -gt 0 ]; do
     -h|--help)
       echo "Uso: install.sh [--claude-code|--codex|--gemini|--copilot|--generic|--all] [--dir RUTA]"
       echo "Sin opciones, detecta la primera IA instalada en este equipo."
-      echo "Instala la skill timonel y las 235 skills en la carpeta de skills de la IA."
+      echo "Instala la skill timonel y las 246 skills en la carpeta de skills de la IA."
       echo "Con --dir RUTA, instala todo en RUTA (carpeta de skills)."
       exit 0 ;;
     *) echo "Opción desconocida: $1" >&2; exit 1 ;;
@@ -112,5 +112,5 @@ else
 fi
 
 echo ""
-echo "Timonel instalado con sus 235 skills. Pídele a tu IA: «usa la skill timonel para desarrollar este proyecto»."
+echo "Timonel instalado con sus 246 skills. Pídele a tu IA: «usa la skill timonel para desarrollar este proyecto»."
 echo "Primero define el objetivo, el alcance y los criterios de aceptación; Timonel hace el resto."

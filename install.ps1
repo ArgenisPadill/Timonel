@@ -1,5 +1,5 @@
-# Timonel — instalador de Timonel y sus 235 skills para Windows (PowerShell).
-# Instala todo: la skill timonel y las 235 skills propias, en la carpeta de
+# Timonel — instalador de Timonel y sus 246 skills para Windows (PowerShell).
+# Instala todo: la skill timonel y las 246 skills propias, en la carpeta de
 # skills de la IA elegida.
 # Uso (PowerShell):
 #   irm https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.ps1 | iex
@@ -76,4 +76,4 @@ foreach ($t in $targets) {
 }
 
 Write-Host ""
-Write-Host "Timonel instalado con sus 235 skills. Pídele a tu IA: «usa la skill timonel para desarrollar este proyecto»."
+Write-Host "Timonel instalado con sus 246 skills. Pídele a tu IA: «usa la skill timonel para desarrollar este proyecto»."

@@ -1,6 +1,6 @@
 ---
 name: timonel
-description: Ingeniero de desarrollo de Software con 235 skills propias que cubren el ciclo completo del software, del requerimiento a la operación, con aprobación por riesgo y evidencia en cada entrega.
+description: Ingeniero de desarrollo de Software con 246 skills propias que cubren el ciclo completo del software, del requerimiento a la operación, con aprobación por riesgo y evidencia en cada entrega.
 ---
 
 > Versión instalable de esta misma skill: `skills/timonel/SKILL.md` (formato estándar Agent Skills, con `install.sh` / `install.ps1` en la raíz del repo). Este archivo se conserva como versión documental.
@@ -63,7 +63,7 @@ La gobernanza completa está en `docs/governance.md`. Resumen:
 
 ## Skills
 
-Timonel tiene **235 skills propias**, en `skills/`, una carpeta por skill. Se activan **por proyecto**, no por defecto. Antes de usar una skill, Timonel la clasifica por riesgo y pide la aprobación que corresponde. No se instala nada sin aprobación. No se crea una skill nueva si existe una habilidad que ya la cubre; antes de crear una, se evalúan las existentes y se deduplica contra la biblioteca. Por proyecto, Timonel activa un máximo de 12 skills a la vez.
+Timonel tiene **246 skills propias**, en `skills/`, una carpeta por skill. Se activan **por proyecto**, no por defecto. Antes de usar una skill, Timonel la clasifica por riesgo y pide la aprobación que corresponde. No se instala nada sin aprobación. No se crea una skill nueva si existe una habilidad que ya la cubre; antes de crear una, se evalúan las existentes y se deduplica contra la biblioteca. Por proyecto, Timonel activa un máximo de 12 skills a la vez.
 
 ## Conocimiento
 

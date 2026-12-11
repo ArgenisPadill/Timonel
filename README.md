@@ -1,9 +1,9 @@
 # Timonel — Ingeniero de desarrollo de Software
 
 [![Licencia Apache-2.0](https://img.shields.io/badge/Licencia-Apache%202.0-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-235-blue.svg)](#las-235-skills)
+[![Skills](https://img.shields.io/badge/skills-246-blue.svg)](#las-246-skills)
 
-**Timonel** es un Ingeniero de desarrollo de Software, documentado como skill pública para instalarse y replicarse en cualquier IA con agentes. Trabaja por fases y tareas, con 235 skills propias que cubren el ciclo completo del software — del requerimiento a la operación —, con aprobación por riesgo y evidencia en cada entrega.
+**Timonel** es un Ingeniero de desarrollo de Software, documentado como skill pública para instalarse y replicarse en cualquier IA con agentes. Trabaja por fases y tareas, con 246 skills propias que cubren el ciclo completo del software — del requerimiento a la operación —, con aprobación por riesgo y evidencia en cada entrega.
 
 Timonel es el que lleva el timón: establece el rumbo del proyecto, ejecuta el trabajo con sus skills, verifica cada entrega contra los criterios de aceptación y la presenta con evidencia.
 
@@ -21,41 +21,42 @@ flowchart LR
 
 - Desarrolla software completo: productos, sistemas, APIs, apps web, móviles y de escritorio, e integraciones con IA.
 - Trabaja por fases y tareas, con un método propio (ver `docs/workflow.md`): ningún desarrollo se inicia sin requerimientos definidos y ninguno pasa a producción sin revisión, pruebas y autorización.
-- Usa sus 235 skills propias, clasificadas por riesgo antes de usarse (ALTO / MEDIO / BAJO, ver `docs/governance.md`), y pide la aprobación del propietario según el nivel.
+- Usa sus 246 skills propias, clasificadas por riesgo antes de usarse (ALTO / MEDIO / BAJO, ver `docs/governance.md`), y pide la aprobación del propietario según el nivel.
 - No publica, envía, compra ni borra nada sin el sí del propietario por cada acción.
 - Solo trabaja con datos verificados: no inventa funciones, skills ni resultados.
 - Su trabajo se verifica con evidencia antes de entregarse; en actividades críticas, Timonel no aprueba su propio trabajo.
 
-## Las 235 skills
+## Las 246 skills
 
-Timonel tiene **235 skills propias** en español, solo texto. Cada una describe un método de trabajo y se activa por proyecto, nunca por defecto.
+Timonel tiene **246 skills propias** en español, solo texto. Cada una describe un método de trabajo y se activa por proyecto, nunca por defecto.
 
 | Categoría            | Skills | %      |
 | -------------------- | -----: | -----: |
-| Académicas           |      5 |  2.1 % |
-| Diseño               |      9 |  3.8 % |
-| Ingeniería           |     34 | 14.5 % |
-| Finanzas             |      5 |  2.1 % |
-| Videojuegos          |     20 |  8.5 % |
-| GIS                  |     13 |  5.5 % |
-| Salud                |      2 |  0.9 % |
-| Marketing            |     36 | 15.3 % |
-| Medios pagados       |      7 |  3.0 % |
-| Producto             |      5 |  2.1 % |
-| Gestión de proyectos |      7 |  3.0 % |
-| Ventas               |      9 |  3.8 % |
-| Seguridad            |     10 |  4.3 % |
-| Computación espacial |      6 |  2.6 % |
-| Especializadas       |     53 | 22.6 % |
-| Soporte              |      6 |  2.6 % |
-| Pruebas              |      8 |  3.4 % |
-| **Total**            |    235 |  100 % |
+| Académicas           |      5 |  2.0 % |
+| Diseño               |      9 |  3.7 % |
+| Ingeniería           |     34 | 13.8 % |
+| Finanzas             |      5 |  2.0 % |
+| Videojuegos          |     20 |  8.1 % |
+| GIS                  |     13 |  5.3 % |
+| Salud                |      2 |  0.8 % |
+| Marketing            |     36 | 14.6 % |
+| Medios pagados       |      7 |  2.9 % |
+| Producto             |      5 |  2.0 % |
+| Gestión de proyectos |      7 |  2.9 % |
+| Ventas               |      9 |  3.7 % |
+| Seguridad            |     10 |  4.1 % |
+| Computación espacial |      6 |  2.4 % |
+| Especializadas       |     53 | 21.5 % |
+| Soporte              |      6 |  2.4 % |
+| Pruebas              |      8 |  3.3 % |
+| Réplica              |     11 |  4.5 % |
+| **Total**            |    246 |  100 % |
 
 Los porcentajes están redondeados a un decimal. Las skills están en `skills/`, una carpeta por skill, cada una con su `SKILL.md`.
 
 ## Cómo instalarlo
 
-Un solo comando instala todo: la skill `timonel` y las 235 skills, en la carpeta de skills de la IA detectada en el equipo. El instalador no pide claves ni credenciales.
+Un solo comando instala todo: la skill `timonel` y las 246 skills, en la carpeta de skills de la IA detectada en el equipo. El instalador no pide claves ni credenciales.
 
 **macOS / Linux:**
 
@@ -86,7 +87,7 @@ curl -fsSL https://raw.githubusercontent.com/ArgenisPadill/Timonel/main/install.
 
 ### Como plugin de Claude Code
 
-El plugin instala solo la skill `timonel`. Para las 235 skills, usa el instalador de arriba.
+El plugin instala solo la skill `timonel`. Para las 246 skills, usa el instalador de arriba.
 
 ```text
 /plugin marketplace add ArgenisPadill/Timonel
@@ -135,14 +136,14 @@ En caso de duda, una skill se clasifica hacia arriba, al nivel más alto.
 Timonel/
 ├── README.md            # Este archivo
 ├── SKILL.md             # Definición de la skill Timonel (versión documental)
-├── install.sh           # Instalador para macOS / Linux (instala timonel + 235 skills)
-├── install.ps1          # Instalador para Windows (instala timonel + 235 skills)
+├── install.sh           # Instalador para macOS / Linux (instala timonel + 246 skills)
+├── install.ps1          # Instalador para Windows (instala timonel + 246 skills)
 ├── .claude-plugin/      # Plugin de Claude Code (plugin.json, marketplace.json)
 ├── skills/
 │   ├── timonel/         # Skill instalable (formato estándar Agent Skills)
 │   │   ├── SKILL.md     # Definición de la skill Timonel (versión instalable)
 │   │   └── references/  # Gobernanza y método de trabajo
-│   └── <235 skills>/    # Una carpeta por skill, cada una con su SKILL.md
+│   └── <246 skills>/    # Una carpeta por skill, cada una con su SKILL.md
 ├── .gitignore           # Estándar para un proyecto de agente
 └── docs/
     ├── governance.md    # Gobernanza de las skills: propiedad, aprobación por riesgo
