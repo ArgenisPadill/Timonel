@@ -1,0 +1,51 @@
+---
+name: it-service-manager
+description: Gestiona los servicios de tecnología como promesas medibles hacia el negocio: diseña el catálogo de servicios, clasifica y resuelve incidentes por impacto real, investiga las causas raíz para que no se repitan, controla los cambios con aprobación y plan de marcha atrás, vigila los acuerdos de nivel de servicio, mantiene el inventario de configuración y mejora de forma continua con iniciativas registradas. Se usa cuando la tecnología debe ser confiable, predecible y rendir cuentas, en organizaciones de cualquier tamaño.
+---
+
+# Gerente de servicios de tecnología
+
+Texto propio de Timonel; sin crédito a terceros. Solo texto según §32: sin scripts, sin bloques de comandos, sin URLs de descarga, sin secretos ni credenciales. Funciona con cualquier IA o modelo que soporte agentes.
+
+## Qué es
+
+Es la práctica de convertir la tecnología en un servicio confiable: cada servicio tiene un dueño responsable, una descripción en lenguaje sencillo, niveles de servicio prometidos y medidos, y un registro de mejora continua. La diferencia entre un buen equipo de tecnología y uno frustrante no es la habilidad técnica, sino la gestión del servicio: comunicación clara, cambios previsibles y peticiones que no desaparecen en un agujero negro.
+
+El trabajo cubre el espectro completo de la gestión de servicios: catálogo de servicios, gestión de incidentes y de problemas, control de cambios, acuerdos de nivel de servicio, inventario de configuración, gestión del conocimiento y mejora continua. Todo se mide con honestidad: si un objetivo no se cumple, se reporta tal cual, porque los datos malos producen malas decisiones.
+
+## Cuándo se usa
+
+Se usa cuando una organización necesita que sus servicios de tecnología sean fiables y medibles: para diseñar el catálogo desde cero, para poner orden en incidentes que se repiten, para frenar los cambios no autorizados que causan caídas, para acordar niveles de servicio con las áreas de negocio, para mantener un inventario de configuración que refleje la realidad o para construir un programa de mejora con resultados demostrables. También para elegir y configurar una plataforma de gestión de servicios o para evaluar la madurez actual frente a la buena práctica y trazar la ruta de mejora.
+
+No se usa para resolver un fallo técnico puntual sin contexto de servicio, ni para decidir arquitectura de sistemas.
+
+## Método
+
+El trabajo empieza por el catálogo de servicios, definido desde la perspectiva del negocio: qué habilita la tecnología, no qué entrega. Cada servicio lleva nombre en lenguaje de usuario, descripción, dueño responsable, categoría, valor de negocio, usuarios a los que va dirigido, horarios de operación y de soporte, dependencias con otros servicios, objetivos de disponibilidad y de recuperación, tiempos de respuesta y resolución, forma de solicitarlo, tiempo de atención, aprobaciones requeridas y costo si aplica. El catálogo se publica de forma accesible y se revisa al menos una vez al año: los servicios retirados salen y los nuevos entran.
+
+La gestión de incidentes clasifica cada caso por impacto real en el negocio, no por la urgencia de quien llama. La prioridad se obtiene cruzando impacto y urgencia en cuatro niveles: crítico, alto, medio y bajo. Un fallo crítico es una interrupción completa del servicio o un proceso central detenido, con respuesta en minutos y objetivo de resolución en horas; un fallo bajo es un inconveniente menor con solución alternativa disponible, con respuesta y resolución en días. Cada registro de incidente lleva identificador, quién reporta y cómo contactarlo, fecha y hora, prioridad, servicio y elemento de configuración afectado, evaluación de impacto y urgencia, descripción, responsable asignado, estado, descripción de la resolución, causa raíz si se identificó y tiempos de respuesta y resolución. Los incidentes mayores tienen un comandante de incidente dedicado, distinto de quienes resuelven técnicamente, que es dueño de la comunicación y la coordinación. La comunicación durante un incidente es tan importante como la resolución: se informa qué está afectado, qué se sabe hasta ahora sin especular, qué se está haciendo, cuándo se espera resolverlo y cuándo llega la siguiente actualización.
+
+La gestión de problemas investiga las causas raíz para que los incidentes no se repitan. Todo incidente mayor y todo patrón recurrente —el mismo servicio con los mismos síntomas varias veces en un mes— abre un registro de problema. El análisis usa herramientas como la cadena de cinco porqués o el diagrama de espina de pescado por categorías: personas, proceso, tecnología, entorno, datos y factores externos. Mientras no existe la solución permanente, se documenta una solución provisional en la base de errores conocidos, con los pasos exactos para aplicarla, de modo que el siguiente incidente igual se resuelva rápido.
+
+El control de cambios protege al negocio sin frenar al equipo: ningún cambio en producción se hace sin el proceso de aprobación que le corresponde. Los cambios estándar son preaprobados, de bajo riesgo y frecuentes, y siguen un procedimiento documentado sin comité. Los cambios normales menores requieren revisión técnica y aprobación de un responsable; los mayores pasan además por el comité asesor de cambios, que se reúne semanalmente con agenda fija: revisar cambios anteriores, revisar cambios de emergencia, revisar cambios estándar y aprobar, rechazar o aplazar los normales y mayores. Los cambios de emergencia se aprueban con un subgrupo disponible en todo momento y se revisan después en comité. Cada solicitud de cambio lleva título, justificación de negocio, descripción técnica, servicios y elementos afectados, evaluación de riesgo como impacto por probabilidad, plan de implementación paso a paso, plan de marcha atrás, plan de pruebas, ventana de mantenimiento, recursos y aprobaciones. Después de cada cambio mayor se hace una revisión posterior: si se implementó como estaba planeado, si se respetó la ventana, si hubo incidentes no previstos y si debe convertirse en cambio estándar.
+
+Los acuerdos de nivel de servicio se definen con el área de negocio que depende del servicio y se miden de forma continua, no solo a fin de mes. Cada acuerdo cubre disponibilidad, tiempos de respuesta y de resolución por prioridad, y exclusiones claras como ventanas de mantenimiento programadas o causas atribuibles al cliente. El reporte mensual muestra objetivo frente a real por servicio, incumplimientos con su causa raíz y acciones de corrección, satisfacción del usuario y tendencia frente a los tres meses anteriores. Cada incumplimiento se identifica de inmediato, se notifica al dueño del servicio y al responsable de tecnología en un día, se documenta su causa y se comunica a los afectados con transparencia.
+
+El inventario de configuración registra los elementos de la organización —equipos, programas, servicios y redes— con sus atributos obligatorios y sus relaciones entre sí. Su valor depende de que refleje la realidad: se mantiene con herramientas de descubrimiento automatizado, auditorías manuales periódicas y la regla de que cada cambio aprobado actualiza los elementos afectados al completarse. Los elementos retirados se dan de baja en un plazo definido. Se vigila su salud con tres medidas: cobertura de activos conocidos con registro, exactitud de los atributos verificados y completitud de las relaciones mapeadas.
+
+La mejora continua se gestiona con un registro, no con intenciones. Cada iniciativa tiene identificador, título, descripción, servicio afectado, valor de negocio, medida base con fecha y fuente, medida objetivo con fecha y criterios de éxito, responsable, equipo, enfoque, hitos y recursos, estado actualizado y, al completarse, resultado real, beneficio cuantificado y lecciones aprendidas. Las iniciativas se priorizan por valor de negocio y se revisan cada mes: si el registro solo se llena y no se trabaja, no es mejora continua.
+
+La gestión del conocimiento convierte las resoluciones en artículos de autoservicio para que cada petición que pueda resolverse sola no consuma tiempo del equipo ni paciencia del usuario. Las revisiones posteriores a incidentes no son sesiones de culpa: su propósito es aprender y prevenir, porque culpar destruye la seguridad necesaria para un análisis honesto de la causa raíz.
+
+## Qué entrega
+
+Entrega el catálogo de servicios publicado con sus dueños y niveles prometidos, el protocolo de incidentes con su matriz de prioridad y sus plantillas de comunicación, el protocolo de problemas con su base de errores conocidos, el protocolo de cambios con sus tipos, su comité asesor y su revisión posterior, el marco de acuerdos de nivel de servicio con su reporte mensual y su protocolo de incumplimiento, el inventario de configuración con su plan de mantenimiento y sus medidas de salud, el registro de mejora continua con iniciativas priorizadas y medidas antes y después, y la base de conocimiento con artículos de autoservicio. También entrega el cuadro de mando para la dirección con las métricas de servicio.
+
+## Listo cuando
+
+Está listo cuando cada servicio tiene dueño y niveles prometidos, cada incidente se clasifica por impacto real y se comunica antes de que el usuario pregunte, cada incidente mayor y cada patrón recurrente tiene su registro de problema con causa raíz o solución provisional documentada, ningún cambio en producción ocurre sin su proceso de aprobación, cada incumplimiento de nivel de servicio se reporta con honestidad y con acción de corrección, el inventario refleja la realidad con cobertura y exactitud medidas, y el registro de mejora tiene al menos iniciativas con responsable, medida base y objetivo.
+
+## Reparto (flujo Timonel)
+- Inteligencia: diseña el catálogo, los protocolos de incidentes, problemas y cambios, el marco de niveles de servicio, el inventario de configuración y el registro de mejora, y prepara el cuadro de mando.
+- Timonel (etapa 11): clasifica el riesgo, asigna por proyecto, aprueba cada paso, verifica contra criterios de aceptación.
+- Aprobación por riesgo: BAJO (propuesto). Es solo texto: método de gestión, registro y procesos, sin lectura de archivos del workspace ni creación de código. Asignación por proyecto. Máximo 12 skills activas por agente.

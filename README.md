@@ -153,4 +153,6 @@ timonel/
 
 ## Licencia
 
-License: to be decided.
+Este repositorio se distribuye bajo la licencia Apache-2.0 (ver `LICENSE`).
+
+Las 235 skills en `skills/` (excepto `skills/timonel/`) fueron reescritas en palabras propias a partir de los perfiles de la colección `agency-agents` (Raheel2774/agency-agents, licencia MIT, Copyright (c) 2025 AgentLand Contributors).
