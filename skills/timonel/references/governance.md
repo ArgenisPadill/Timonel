@@ -82,7 +82,7 @@ De mayor a menor prioridad: restricciones de seguridad de la plataforma; políti
 
 ## Creación de skills
 
-Una skill nueva se escribe como texto propio, en palabras propias. Antes de instalarla, se deduplica contra la biblioteca y se clasifica por riesgo. No se crea un `SKILL.md` para capacidades nativas del modelo. Nada se instala sin clasificación y sin la aprobación que corresponde.
+Una skill nueva se escribe con texto propio. Antes de instalarla, se deduplica contra la biblioteca y se clasifica por riesgo. No se crea un `SKILL.md` para capacidades nativas del modelo. Nada se instala sin clasificación y sin la aprobación que corresponde.
 
 ## Verificación independiente
 

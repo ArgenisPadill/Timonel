@@ -28,7 +28,7 @@ flowchart LR
 
 ## Las 235 skills
 
-Timonel tiene **235 skills propias**, escritas en palabras propias, en español, solo texto. Cada una describe un método de trabajo y se activa por proyecto, nunca por defecto. La tabla muestra cómo se distribuyen por categoría.
+Timonel tiene **235 skills propias** en español, solo texto. Cada una describe un método de trabajo y se activa por proyecto, nunca por defecto.
 
 | Categoría            | Skills | %      |
 | -------------------- | -----: | -----: |
@@ -161,5 +161,3 @@ Timonel/
 ## Licencia
 
 Este repositorio se distribuye bajo la licencia Apache-2.0 (ver `LICENSE`).
-
-Las 235 skills en `skills/` (excepto `skills/timonel/`) fueron reescritas en palabras propias a partir de los perfiles de la colección `agency-agents` (Raheel2774/agency-agents, licencia MIT, Copyright (c) 2025 AgentLand Contributors).
